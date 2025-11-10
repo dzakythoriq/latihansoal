@@ -1,0 +1,26 @@
+[
+    {
+        "nama": "Morgan",
+        "no_hp": "08123456789",
+        "layanan": "Ekspres",
+        "jarak": 10,
+        "total_biaya": 50000,
+        "waktu": "2025-11-10 04:06:51"
+    },
+    {
+        "nama": "Morgan",
+        "no_hp": "08123456789",
+        "layanan": "Drone Delivery",
+        "jarak": 3,
+        "total_biaya": 60000,
+        "waktu": "2025-11-10 04:07:13"
+    },
+    {
+        "nama": "Wirandy",
+        "no_hp": "082134659870",
+        "layanan": "Ekspres",
+        "jarak": 4.3,
+        "total_biaya": 27200,
+        "waktu": "2025-11-10 04:10:06"
+    }
+]
